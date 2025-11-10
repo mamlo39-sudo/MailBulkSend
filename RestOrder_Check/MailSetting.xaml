@@ -1,0 +1,52 @@
+﻿<Window x:Class="RestOrder_Check.MailSetting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RestOrder_Check"
+        mc:Ignorable="d"
+        x:Name="WinMnt"
+        ResizeMode="NoResize"
+        Loaded="WinMnt_Loaded"
+        Title="メール設定" Height="500" Width="390">
+    <Grid>
+        <Grid x:Name="LayoutRoot" Background="#FF2B6F7A" Grid.ColumnSpan="2">
+            <TextBlock Text="送信者名" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,10,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtSendUser" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,10,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="送信元アドレス" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,40,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtSendAddress" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,40,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="メールタイトル" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,70,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtTitle" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,70,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="SMTPサーバ" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,100,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtSmtp" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,100,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="ポート番号" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,130,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtPort" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,130,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="ユーザID" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,160,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtUserID" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,160,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="パスワード" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,190,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtPassword" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,190,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="メール本文" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,220,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBlock Text="回答期限を追加する場合は「@回答期限」と入力" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Left" Margin="140,220,0,0" 
+            Foreground="Red" Height="20" Width="250" FontSize="11" />
+            <TextBox x:Name="txtMailText" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="10,240,0,0" Width="350" Height="180" 
+            TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" FontSize="12" />
+            <Button x:Name="btnUpdate" Content="設定更新" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="270,430,0,0" 
+            Height="20" Width="90" Click="btnUpdate_Click"/>
+        </Grid>
+    </Grid>
+</Window>

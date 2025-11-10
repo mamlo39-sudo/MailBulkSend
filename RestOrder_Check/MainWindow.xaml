@@ -1,0 +1,67 @@
+﻿<Window x:Class="RestOrder_Check.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RestOrder_Check"
+        mc:Ignorable="d"
+        x:Name="WinMain"
+        Loaded="WinMain_Loaded"
+        ResizeMode="NoResize"
+        Title="納期確認_メール送信アプリ" Height="200" Width="570">
+
+    <Grid>
+        <Grid x:Name="LayoutRoot" Background="#FF2B6F7A" Grid.ColumnSpan="2">
+            <TextBlock Text="納期" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,10,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <DatePicker x:Name="dtpFrom" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="140,10,0,0" 
+            Height="20" Width="130"/>
+            <TextBlock Text="～" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="270,10,0,0" 
+            Foreground="AliceBlue" Height="20" Width="40" FontSize="20" FontWeight="Heavy"/>
+            <DatePicker x:Name="dtpEnd" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="310,10,0,0" 
+            Height="20" Width="130"/>
+
+            <TextBlock Text="業者CD" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,40,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <ComboBox x:Name="cmbVender_From" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="140,40,0,0" Width="130" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="～" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="270,40,0,0" 
+            Foreground="AliceBlue" Height="20" Width="40" FontSize="20" FontWeight="Heavy"/>
+            <ComboBox x:Name="cmbVender_End" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="310,40,0,0" Width="130" Height="20" 
+            FontSize="12" />
+
+            <TextBlock Text="ファイル出力先" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,70,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtOutFolder" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,70,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <Button x:Name="btnOutFolder" Content="フォルダ指定" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="370,70,0,0" 
+            Height="20" Width="70" Click="btnOutFolder_Click" />
+
+            <TextBlock Text="宛先リスト" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,100,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="120" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtGList" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="130,100,0,0" Width="230" Height="20" 
+            FontSize="12" />
+            <Button x:Name="btnMailTo" Content="ファイル指定" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="370,100,0,0" 
+            Height="20" Width="70" Click="btnMailTo_Click" />
+
+            <TextBlock Text="回答期限" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="10,130,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="65" FontSize="15" FontWeight="Heavy"/>
+            <TextBox x:Name="txtAnswerlimit" Text="" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="75,130,0,0" Width="55" Height="20" 
+            FontSize="12" />
+            <TextBlock Text="添付なし" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="240,130,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="65" FontSize="15" FontWeight="Heavy"/>
+            <CheckBox x:Name="chkNottmp" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="310,132,0,0" Checked="chkNottmp_Checked"/>
+            <TextBlock Text="別ファイル添付" VerticalAlignment="Top" HorizontalAlignment="Left"  TextAlignment="Center" Margin="340,130,0,0" 
+            Foreground="AliceBlue" Background="#FF5CC7C7" Height="20" Width="100" FontSize="15" FontWeight="Heavy"/>
+            <CheckBox x:Name="chkAnothertmp" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="445,132,0,0" Checked="chkAnothertmp_Checked"/>
+
+
+            <Button x:Name="btnCal" Content="注残データ作成" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="450,10,0,0" 
+            Height="80" Width="90" Click="btnCal_Click" />
+            <Button x:Name="btnMailSend" Content="メール送信" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="450,100,0,0" 
+            Height="20" Width="90" Click="btnMailSend_Click"/>
+            <Button x:Name="btnMailSetting" Content="メール送信設定" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="140,130,0,0" 
+            Height="20" Width="90" Click="btnMailSetting_Click"/>
+        </Grid>
+    </Grid>
+</Window>
